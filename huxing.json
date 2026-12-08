@@ -1,0 +1,351 @@
+{
+    "metadata": {
+      "source": "酷家乐墙体定位图",
+      "scale": "1:55",
+      "orientation": "上北下南左西右东",
+      "origin": "西南角(0,0)",
+      "coordinateTransform": {
+        "flipY": false,
+        "yMax": 9743,
+        "note": "若导出数据 Y 与「南=0 北=增」相反，可设 flipY=true，并核对 yMax"
+      },
+      "closureWalls": "w023/w024 为外轮廓闭合补段；若与导出 CAD 不一致，请以 DWG 为准替换坐标",
+      "totalSize": {
+        "widthEastWest": 9334,
+        "depthNorthSouth": 9743,
+        "unit": "mm"
+      },
+      "envelope": {
+        "description": "外墙包络：东西×南北大矩形 + 西北入户凹口。外轮廓以此为准；walls 中 w001/w007/w023 等折线仅作历史数据，不参与外壳。",
+        "widthMm": 9334,
+        "depthMm": 9743,
+        "heightMm": 2800,
+        "outerThicknessMm": 240,
+        "northwestNotch": {
+          "fromWestMm": 483,
+          "openingWidthMm": 1026,
+          "depthSouthMm": 1500,
+          "padWestMm": 120,
+          "padEastMm": 120,
+          "note": "与 CAD 北墙 483+1026 入户段对齐；进深 depthSouthMm 请按图纸玄关深度修改"
+        }
+      },
+      "wallThickness": {
+        "mainWall": 240,
+        "partitionWall": 120,
+        "specialWall": 530
+      }
+    },
+    "walls": [
+      {
+        "id": "w001",
+        "type": "externalMainWall",
+        "start": {"x": 0, "y": 0},
+        "end": {"x": 3219, "y": 0},
+        "thickness": 240,
+        "height": 2800
+      },
+      {
+        "id": "w002",
+        "type": "externalMainWall",
+        "start": {"x": 3219, "y": 0},
+        "end": {"x": 3219, "y": 3743},
+        "thickness": 240,
+        "height": 2800
+      },
+      {
+        "id": "w003",
+        "type": "partitionWall",
+        "start": {"x": 3219, "y": 0},
+        "end": {"x": 3219, "y": 3743},
+        "thickness": 120,
+        "height": 2800
+      },
+      {
+        "id": "w004",
+        "type": "externalMainWall",
+        "start": {"x": 3219, "y": 0},
+        "end": {"x": 5503, "y": 0},
+        "thickness": 240,
+        "height": 2800
+      },
+      {
+        "id": "w005",
+        "type": "externalMainWall",
+        "start": {"x": 5503, "y": 0},
+        "end": {"x": 5503, "y": 4212},
+        "thickness": 240,
+        "height": 2800
+      },
+      {
+        "id": "w006",
+        "type": "externalMainWall",
+        "start": {"x": 5503, "y": 0},
+        "end": {"x": 9334, "y": 0},
+        "thickness": 240,
+        "height": 2800
+      },
+      {
+        "id": "w007",
+        "type": "externalMainWall",
+        "start": {"x": 9334, "y": 0},
+        "end": {"x": 9334, "y": 2929},
+        "thickness": 240,
+        "height": 2800
+      },
+      {
+        "id": "w023",
+        "type": "externalMainWall",
+        "start": {"x": 9334, "y": 2929},
+        "end": {"x": 9334, "y": 7043},
+        "thickness": 240,
+        "height": 2800,
+        "note": "闭合外轮廓：东侧竖向补段（连接 w007 顶端与 w014 标高）"
+      },
+      {
+        "id": "w024",
+        "type": "externalMainWall",
+        "start": {"x": 9334, "y": 7043},
+        "end": {"x": 5089, "y": 7043},
+        "thickness": 240,
+        "height": 2800,
+        "note": "闭合外轮廓：北侧 y=7043 东段水平补段，与 w014 起点衔接"
+      },
+      {
+        "id": "w008",
+        "type": "partitionWall",
+        "start": {"x": 9334, "y": 2929},
+        "end": {"x": 7557, "y": 2929},
+        "thickness": 120,
+        "height": 2800
+      },
+      {
+        "id": "w009",
+        "type": "partitionWall",
+        "start": {"x": 7557, "y": 2929},
+        "end": {"x": 7557, "y": 4413},
+        "thickness": 120,
+        "height": 2800
+      },
+      {
+        "id": "w010",
+        "type": "partitionWall",
+        "start": {"x": 7557, "y": 4413},
+        "end": {"x": 6073, "y": 4413},
+        "thickness": 120,
+        "height": 2800
+      },
+      {
+        "id": "w011",
+        "type": "partitionWall",
+        "start": {"x": 6073, "y": 4413},
+        "end": {"x": 6073, "y": 5897},
+        "thickness": 120,
+        "height": 2800
+      },
+      {
+        "id": "w012",
+        "type": "partitionWall",
+        "start": {"x": 6073, "y": 5897},
+        "end": {"x": 5089, "y": 5897},
+        "thickness": 120,
+        "height": 2800
+      },
+      {
+        "id": "w013",
+        "type": "partitionWall",
+        "start": {"x": 5089, "y": 5897},
+        "end": {"x": 5089, "y": 7043},
+        "thickness": 120,
+        "height": 2800
+      },
+      {
+        "id": "w014",
+        "type": "externalMainWall",
+        "start": {"x": 5089, "y": 7043},
+        "end": {"x": 4599, "y": 7043},
+        "thickness": 240,
+        "height": 2800
+      },
+      {
+        "id": "w015",
+        "type": "externalMainWall",
+        "start": {"x": 4599, "y": 7043},
+        "end": {"x": 4599, "y": 8043},
+        "thickness": 240,
+        "height": 2800
+      },
+      {
+        "id": "w016",
+        "type": "externalMainWall",
+        "start": {"x": 4599, "y": 8043},
+        "end": {"x": 3379, "y": 8043},
+        "thickness": 240,
+        "height": 2800
+      },
+      {
+        "id": "w017",
+        "type": "externalMainWall",
+        "start": {"x": 3379, "y": 8043},
+        "end": {"x": 3379, "y": 8743},
+        "thickness": 240,
+        "height": 2800
+      },
+      {
+        "id": "w018",
+        "type": "externalMainWall",
+        "start": {"x": 3379, "y": 8743},
+        "end": {"x": 2779, "y": 8743},
+        "thickness": 240,
+        "height": 2800
+      },
+      {
+        "id": "w019",
+        "type": "externalMainWall",
+        "start": {"x": 2779, "y": 8743},
+        "end": {"x": 2779, "y": 0},
+        "thickness": 240,
+        "height": 2800
+      },
+      {
+        "id": "w020",
+        "type": "externalMainWall",
+        "start": {"x": 2779, "y": 0},
+        "end": {"x": 0, "y": 0},
+        "thickness": 240,
+        "height": 2800
+      },
+      {
+        "id": "w021",
+        "type": "specialWall",
+        "start": {"x": 4000, "y": 0},
+        "end": {"x": 5503, "y": 0},
+        "thickness": 530,
+        "height": 2800,
+        "note": "标注墙厚530mm区域"
+      },
+      {
+        "id": "w022",
+        "type": "specialWall",
+        "start": {"x": 7000, "y": 0},
+        "end": {"x": 9334, "y": 0},
+        "thickness": 530,
+        "height": 2800,
+        "note": "标注墙厚530mm区域"
+      }
+    ],
+    "openings": [
+      {
+        "id": "d001",
+        "type": "entranceDoor",
+        "position": {"x": 3000, "y": 8743},
+        "size": {"width": 900, "height": 2100},
+        "direction": "outward",
+        "note": "入户门（图纸左上角红色标记位置）"
+      },
+      {
+        "id": "w001",
+        "type": "window",
+        "position": {"x": 1600, "y": 0},
+        "size": {"width": 3219, "height": 1500},
+        "sillHeight": 900,
+        "note": "南侧左窗"
+      },
+      {
+        "id": "w002",
+        "type": "window",
+        "position": {"x": 4300, "y": 0},
+        "size": {"width": 2286, "height": 1500},
+        "sillHeight": 900,
+        "note": "南侧中窗"
+      },
+      {
+        "id": "w003",
+        "type": "window",
+        "position": {"x": 7000, "y": 0},
+        "size": {"width": 2445, "height": 1500},
+        "sillHeight": 900,
+        "note": "南侧右窗"
+      },
+      {
+        "id": "w004",
+        "type": "window",
+        "position": {"x": 4599, "y": 7500},
+        "size": {"width": 1200, "height": 1500},
+        "sillHeight": 900,
+        "note": "北侧内窗"
+      },
+      {
+        "id": "w005",
+        "type": "window",
+        "position": {"x": 5500, "y": 7000},
+        "size": {"width": 1500, "height": 1500},
+        "sillHeight": 900,
+        "note": "北侧中窗"
+      },
+      {
+        "id": "w006",
+        "type": "window",
+        "position": {"x": 7500, "y": 5000},
+        "size": {"width": 1200, "height": 1500},
+        "sillHeight": 900,
+        "note": "东侧内窗"
+      }
+    ],
+    "rooms": [
+      {
+        "id": "r001",
+        "name": "客厅",
+        "position": {"x": 3219, "y": 0},
+        "size": {"width": 2284, "depth": 3743},
+        "area": 8.55,
+        "wallThickness": 120,
+        "note": "南侧中间大空间"
+      },
+      {
+        "id": "r002",
+        "name": "主卧",
+        "position": {"x": 5503, "y": 0},
+        "size": {"width": 3831, "depth": 4212},
+        "area": 16.14,
+        "wallThickness": 240,
+        "note": "南侧右侧大空间"
+      },
+      {
+        "id": "r003",
+        "name": "次卧",
+        "position": {"x": 0, "y": 0},
+        "size": {"width": 3219, "depth": 3743},
+        "area": 12.05,
+        "wallThickness": 240,
+        "note": "南侧左侧大空间"
+      },
+      {
+        "id": "r004",
+        "name": "厨房",
+        "position": {"x": 3379, "y": 7043},
+        "size": {"width": 1220, "depth": 1700},
+        "area": 2.07,
+        "wallThickness": 120,
+        "note": "北侧左上角空间"
+      },
+      {
+        "id": "r005",
+        "name": "卫生间",
+        "position": {"x": 5089, "y": 5897},
+        "size": {"width": 984, "depth": 1146},
+        "area": 1.13,
+        "wallThickness": 120,
+        "note": "中部小空间"
+      },
+      {
+        "id": "r006",
+        "name": "餐厅/过道",
+        "position": {"x": 3219, "y": 3743},
+        "size": {"width": 4338, "depth": 3300},
+        "area": 14.32,
+        "wallThickness": 120,
+        "note": "中部连通核心区域"
+      }
+    ]
+  }

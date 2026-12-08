@@ -1,0 +1,41 @@
+.DS_Store
+node_modules
+/dist
+
+# local env files
+.env.local
+.env.*.local
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Blender 工程源文件、临时备份与未引用的超大实验模型（避免触发 GitHub 100MB 单文件限制）
+**/*.blend
+**/*.blend1
+**/__pycache__/
+*.pyc
+public/room/Blender-Furniture.glb
+public/room/Window*.glb
+public/room/fangwu.glb
+public/room/room.glb
+public/room/room2.glb
+public/room/xiaoren.glb
+public/room/室内_backup.glb
+public/room/室内1.glb
+public/room/fangjian_save_heartbeat.txt
+public/room/mcp_glb_export_test.glb
+public/vm/server_racking_system.glb
+public/libredwg/
+public/threeFile/gltf/

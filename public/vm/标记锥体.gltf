@@ -1,0 +1,110 @@
+{
+    "asset" : {
+        "generator" : "Khronos glTF Blender I/O v3.3.36",
+        "version" : "2.0"
+    },
+    "scene" : 0,
+    "scenes" : [
+        {
+            "name" : "Scene",
+            "nodes" : [
+                0
+            ]
+        }
+    ],
+    "nodes" : [
+        {
+            "mesh" : 0,
+            "name" : "\u9525\u4f53",
+            "rotation" : [
+                -0.9999942779541016,
+                0,
+                0,
+                0.0033841505646705627
+            ]
+        }
+    ],
+    "meshes" : [
+        {
+            "name" : "\u9525\u4f53.001",
+            "primitives" : [
+                {
+                    "attributes" : {
+                        "POSITION" : 0,
+                        "NORMAL" : 1,
+                        "TEXCOORD_0" : 2
+                    },
+                    "indices" : 3
+                }
+            ]
+        }
+    ],
+    "accessors" : [
+        {
+            "bufferView" : 0,
+            "componentType" : 5126,
+            "count" : 32,
+            "max" : [
+                0.6682785749435425,
+                1,
+                0.6682785749435425
+            ],
+            "min" : [
+                -0.6682785749435425,
+                -1,
+                -0.6682785749435425
+            ],
+            "type" : "VEC3"
+        },
+        {
+            "bufferView" : 1,
+            "componentType" : 5126,
+            "count" : 32,
+            "type" : "VEC3"
+        },
+        {
+            "bufferView" : 2,
+            "componentType" : 5126,
+            "count" : 32,
+            "type" : "VEC2"
+        },
+        {
+            "bufferView" : 3,
+            "componentType" : 5123,
+            "count" : 42,
+            "type" : "SCALAR"
+        }
+    ],
+    "bufferViews" : [
+        {
+            "buffer" : 0,
+            "byteLength" : 384,
+            "byteOffset" : 0,
+            "target" : 34962
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 384,
+            "byteOffset" : 384,
+            "target" : 34962
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 256,
+            "byteOffset" : 768,
+            "target" : 34962
+        },
+        {
+            "buffer" : 0,
+            "byteLength" : 84,
+            "byteOffset" : 1024,
+            "target" : 34963
+        }
+    ],
+    "buffers" : [
+        {
+            "byteLength" : 1108,
+            "uri" : "data:application/octet-stream;base64,AAAAAAAAgD8AAACAAAAAAAAAgD8AAACAAAAAAAAAgD8AAACAAAAAAAAAgD8AAACAAAAAAAAAgL8AdJ67AAAAAAAAgL8AdJ67AAAAAAAAgL8AdJ67AAAAADZRrL5OFCu/AAAAADZRrL5OFCu/AAAAADZRrL5OFCu/AAAAADZRrL5OFCu/AHSeOwAAgL8AAACAAHSeOwAAgL8AAACAAHSeOwAAgL8AAACAThQrPzZRrL4AAACAThQrPzZRrL4AAACAThQrPzZRrL4AAACAThQrPzZRrL4AAACAAAAAAAAAgL8AdJ47AAAAAAAAgL8AdJ47AAAAAAAAgL8AdJ47AAAAADZRrL5OFCs/AAAAADZRrL5OFCs/AAAAADZRrL5OFCs/AAAAADZRrL5OFCs/AHSeuwAAgL8AAACAAHSeuwAAgL8AAACAAHSeuwAAgL8AAACAThQrvzZRrL4AAACAThQrvzZRrL4AAACAThQrvzZRrL4AAACAThQrvzZRrL4AAACAqqoqv6uqqj6rqiq/qqoqv6uqqj6rqio/qqoqP6uqqj6rqiq/qqoqP6uqqj6rqio/Os0TvzvNE786zRO/AAAAAAAAgL8AAACAOs0TPzvNE786zRO/qqoqv6uqqj6rqiq/Os0TvzvNE786zRO/Os0TPzvNE786zRO/qqoqP6uqqj6rqiq/AAAAAAAAgL8AAACAOs0TPzvNE786zRO/Os0TPzvNE786zRM/Os0TPzvNE786zRO/Os0TPzvNE786zRM/qqoqP6uqqj6rqiq/qqoqP6uqqj6rqio/Os0TvzvNE786zRM/AAAAAAAAgL8AAACAOs0TPzvNE786zRM/qqoqv6uqqj6rqio/Os0TvzvNE786zRM/Os0TPzvNE786zRM/qqoqP6uqqj6rqio/Os0TvzvNE786zRO/Os0TvzvNE786zRM/AAAAAAAAgL8AAACAqqoqv6uqqj6rqiq/qqoqv6uqqj6rqio/Os0TvzvNE786zRO/Os0TvzvNE786zRM/AACAPgAAQD8AAIA+AABAPwAAgD4AAEA/AACAPgAAQD8AAEA/8bM/PwAAQD/xsz8/AABAP/GzPz8AAIA+4/AWPzzPNT8fwAw/wzBKPx/ADD8AAIA+4/AWPw9MQD8AAEA/D0xAPwAAQD8PTEA/AABAP+E/cz88zzU/4T9zP8QwSj86HtI+AABAPzoe0j4AAEA/AABAPw5MQD8AAEA/DkxAPwAAQD8OTEA/AACAPh0PaT88zzU/4D9zP8MwSj/gP3M/AACAPh0PaT/xsz8/AABAP/GzPz8AAEA/8bM/PwAAQD8Zh7c9AABAPxmHtz0AAEA/H8AMPzzPNT8fwAw/xDBKPxwAAAAHABUAAQAdAAoAAgAQABEAAwAYAAkADgAMAAkADAAGAA8AFwAUAA8AFAANABYAHwAaABYAGgASAB4ACAAEAB4ABAAZAAUACwATAAUAEwAbAA=="
+        }
+    ]
+}

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 768" version="1.1" stroke-linecap="round" stroke-linejoin="round" fill-rule="evenodd" xml:space="preserve" style="background-color:rgb(0,0,0);"><defs>
+<style>g[clip-path] &gt; * {vector-effect: non-scaling-stroke;}</style>
+<clipPath id="clipId0">
+<path d="M0,768 1024,768 1024,0 0,0 z" />
+</clipPath>
+</defs>
+<g clip-path="url(#clipId0)" fill="none" stroke="rgb(191,255,0)" stroke-width="1px">
+<polyline points="476.592,290.503 476.592,259.786 " />
+<polyline points="476.592,259.786 467.261,259.786 " />
+<polyline points="467.261,259.786 467.261,290.503 " />
+<polyline points="467.261,290.503 476.592,290.503 " />
+<polyline points="473.482,290.503 473.482,259.786 " />
+<polyline points="470.371,290.503 470.371,259.786 " />
+<polyline points="507.309,298.757 476.592,298.757 " />
+<polyline points="476.592,298.757 476.592,308.088 " />
+<polyline points="476.592,308.088 507.309,308.088 " />
+<polyline points="507.309,308.088 507.309,298.757 " />
+<polyline points="507.309,301.867 476.592,301.867 " />
+<polyline points="507.309,304.978 476.592,304.978 " />
+<polyline points="643.961,334.528 613.244,334.528 " />
+<polyline points="613.244,334.528 613.244,343.859 " />
+<polyline points="613.244,343.859 643.961,343.859 " />
+<polyline points="643.961,343.859 643.961,334.528 " />
+<polyline points="643.961,337.638 613.244,337.638 " />
+<polyline points="643.961,340.749 613.244,340.749 " />
+<polyline points="578.173,298.757 519.949,298.757 " />
+<polyline points="519.949,298.757 519.949,308.088 " />
+<polyline points="519.949,308.088 578.173,308.088 " />
+<polyline points="578.173,308.088 578.173,298.757 " />
+<polyline points="578.173,301.867 519.949,301.867 " />
+<polyline points="578.173,304.978 519.949,304.978 " />
+<polyline points="451.618,619.185 540.521,619.185 " />
+<polyline points="540.521,619.185 540.521,609.854 " />
+<polyline points="540.521,609.854 451.618,609.854 " />
+<polyline points="451.618,609.854 451.618,619.185 " />
+<polyline points="451.618,616.075 540.521,616.075 " />
+<polyline points="451.618,612.964 540.521,612.964 " />
+<polyline points="560.687,619.185 656.577,619.185 " />
+<polyline points="656.577,619.185 656.577,609.854 " />
+<polyline points="656.577,609.854 560.687,609.854 " />
+<polyline points="560.687,609.854 560.687,619.185 " />
+<polyline points="560.687,616.075 656.577,616.075 " />
+<polyline points="560.687,612.964 656.577,612.964 " />
+<polyline points="311.8,619.185 430.655,619.185 " />
+<polyline points="430.655,619.185 430.655,609.854 " />
+<polyline points="430.655,609.854 311.8,609.854 " />
+<polyline points="311.8,609.854 311.8,619.185 " />
+<polyline points="311.8,616.075 430.655,616.075 " />
+<polyline points="311.8,612.964 430.655,612.964 " />
+</g>
+</svg>
